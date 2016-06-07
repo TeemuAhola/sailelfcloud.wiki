@@ -1,0 +1,19 @@
+# Welcome to the SailElfCloud wiki!
+This application is mobile application for interfacing elfCloud cloud storage service from Sailfish-based mobile phones or tablets (such as Jolla).
+
+ElfCloud (https://secure.elfcloud.fi/en_US/) is Finnish secure cloud storage service whose servers are located in Finland as well.
+
+## Features
+
+Currently available features:
+* Add and browse vaults
+* Add, remove and browse clusters (directories)
+* Add, remove and view data items (files)
+* Upload local files to clusters (images, music, videos, documents)
+* Query of subscription details
+
+Upcoming/under planning features:
+* Downloading remote data items to local folders such as images, music, video, documents, downloads based on mime type of the data item
+* Support for data encryption
+* Local file upload to cloud via sharing
+* Automatic backup of selected local directories to cloud
