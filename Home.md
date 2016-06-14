@@ -13,9 +13,11 @@ Currently available features:
 * Query of subscription details
 
 Upcoming/under planning features:
+* Better cover page usage (upload/download status and other details)
 * Support for data encryption
 * Data item description and tag management
 * Search based on names, description and tags
 * More intelligent file management utilizing caching to prevent unneeded file download
+* Page showing ongoing and past data item upload and download
 * Local file upload to cloud via sharing
 * Automatic backup of selected local directories to cloud
