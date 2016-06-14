@@ -14,6 +14,8 @@ Currently available features:
 
 Upcoming/under planning features:
 * Support for data encryption
+* Data item description and tag management
+* Search based on names, description and tags
 * More intelligent file management utilizing caching to prevent unneeded file download
 * Local file upload to cloud via sharing
 * Automatic backup of selected local directories to cloud
