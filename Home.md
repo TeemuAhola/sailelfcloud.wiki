@@ -21,3 +21,8 @@ Upcoming/under planning features:
 * Page showing ongoing and past data item upload and download
 * Local file upload to cloud via sharing
 * Automatic backup of selected local directories to cloud
+
+## Screenshots
+
+![Login page]( sailelfcloud/screenshots/20160613215424.png )
+![Cluster content]( sailelfcloud/screenshots/20160613220756.png )
