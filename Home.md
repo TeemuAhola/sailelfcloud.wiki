@@ -24,5 +24,5 @@ Upcoming/under planning features:
 
 ## Screenshots
 
-![Login page]( sailelfcloud/screenshots/20160613215424.png )
-![Cluster content]( sailelfcloud/screenshots/20160613220756.png )
+![Login page]( https://github.com/TeemuAhola/sailelfcloud/blob/master/screenshots/20160613215424.png )
+![Cluster content]( https://github.com/TeemuAhola/sailelfcloud/blob/master/screenshots/20160613220756.png )
