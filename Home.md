@@ -13,8 +13,12 @@ Currently available features:
 * Query of subscription details
 
 Upcoming/under planning features:
+
+**Release 1.1.0-0:**
 * Better cover page usage (upload/download status and other details)
 * Support for data encryption
+
+Not yet planned:
 * Data item description and tag management
 * Search based on names, description and tags
 * More intelligent file management utilizing caching to prevent unneeded file download
