@@ -14,7 +14,7 @@ Currently available features:
 
 Upcoming/under planning features:
 
-**Release 1.1.0-0:**
+**Release 2.0.0:**
 * Better cover page usage (upload/download status and other details)
 * Support for data encryption
 
