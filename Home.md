@@ -28,5 +28,5 @@ Not yet planned:
 
 ## Screenshots
 
-![Login page]( https://github.com/TeemuAhola/sailelfcloud/blob/master/screenshots/20160613215424.png )
-![Cluster content]( https://github.com/TeemuAhola/sailelfcloud/blob/master/screenshots/20160613220756.png )
+![Login page]( https://github.com/TeemuAhola/sailelfcloud/blob/master/screenshots/login_page.png )
+![Cluster content]( https://github.com/TeemuAhola/sailelfcloud/blob/master/screenshots/container_view.png )
