@@ -1,7 +1,7 @@
 # Welcome to the SailElfCloud wiki!
-This application is mobile application for interfacing elfCloud cloud storage service from Sailfish-based mobile phones or tablets (such as Jolla).
+This application is mobile application for interfacing elfCLOUD cloud storage service from Sailfish-based mobile phones or tablets (such as Jolla).
 
-ElfCloud (https://secure.elfcloud.fi/en_US/) is Finnish secure cloud storage service whose servers are located in Finland as well.
+elfCLOUD (https://secure.elfcloud.fi/en_US/) is Finnish secure cloud storage service provided by elfGROUP whose servers are located in Finland as well.
 
 ## Features
 
