@@ -5,22 +5,22 @@ elfCLOUD (https://secure.elfcloud.fi/en_US/) is Finnish secure cloud storage ser
 
 ## Features
 
-**Release 1.0.0:**
+**Release 1.0:**
 * Add and browse vaults
 * Add, remove and browse clusters (directories)
 * Add, remove and view data items (files) using external applications
 * Upload local files to clusters (images, music, videos, documents)
 * Query of subscription details
 
-Upcoming/under planning features:
-
-**Release 2.0.0:**
+**Release 2.0:**
 * Better cover page usage (upload/download status and other details)
 * Support for data encryption
 
-Not yet planned:
+**Release 2.1:**
 * Data item description and tag management
 * Search based on names, description and tags
+
+Not yet planned:
 * More intelligent file management utilizing caching to prevent unneeded file download
 * Page showing ongoing and past data item upload and download
 * Local file upload to cloud via sharing
