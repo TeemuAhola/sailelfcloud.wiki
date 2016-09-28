@@ -18,11 +18,11 @@ elfCLOUD (https://secure.elfcloud.fi/en_US/) is Finnish secure cloud storage ser
 
 **Release 2.1:**
 * Data item description and tag management
-* Search based on names, description and tags
+* Page showing ongoing and past data item upload and download (should allow cancelling upload or download of data items)
 
 Not yet planned:
+* Search based on names, description and tags
 * More intelligent file management utilizing caching to prevent unneeded file download
-* Page showing ongoing and past data item upload and download
 * Local file upload to cloud via sharing
 * Automatic backup of selected local directories to cloud
 
