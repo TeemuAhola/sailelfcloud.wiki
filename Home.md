@@ -17,10 +17,10 @@ elfCLOUD (https://secure.elfcloud.fi/en_US/) is Finnish secure cloud storage ser
 * Support for data encryption
 
 **Release 2.1:**
-* Data item description and tag management
 * Page showing ongoing and past data item upload and download (should allow cancelling upload or download of data items)
 
 Not yet planned:
+* Data item description and tag management
 * Search based on names, description and tags
 * More intelligent file management utilizing caching to prevent unneeded file download
 * Local file upload to cloud via sharing
