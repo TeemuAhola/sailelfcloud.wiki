@@ -31,3 +31,4 @@ Not yet planned:
 ![Login page]( https://github.com/TeemuAhola/sailelfcloud/blob/master/screenshots/login_page.png )
 ![Cluster content]( https://github.com/TeemuAhola/sailelfcloud/blob/master/screenshots/container_view.png )
 ![Encrypted file details]( https://github.com/TeemuAhola/sailelfcloud/blob/master/screenshots/encrypted_file_details.png )
+![Transfers]( https://github.com/TeemuAhola/sailelfcloud/blob/master/screenshots/transfers.jpg )
