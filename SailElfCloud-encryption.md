@@ -21,7 +21,7 @@ Unique key can be created from random data which is got from finger movements on
 
 ## Importing from XML
 
-Keys stored to XML files by elfCLOUD Beaver can be imported. The XML files must be located in Documents or Downloads.
+Keys stored to XML files by [elfCLOUD Beaver](https://secure.elfcloud.fi/en_US/apps/beaver/) can be imported. The XML files must be located in Documents or Downloads.
 
 ## Importing from clip-board
 
@@ -32,3 +32,7 @@ Key and initialization vector must be given in hex string format (e.g. 12ABF3). 
 # Using of key
 
 Once at least one key is created, it can be selected to be active one. This selection can be done in log-in screen or in key configuration page. Alternatively no key can be selected which disables encryption for uploaded files. For downloading key is automatically selected from local keys even if no active key is selected.
+
+# Exporting of key
+
+A key can be also exported to XML file compatible with [elfCLOUD Beaver](https://secure.elfcloud.fi/en_US/apps/beaver/). By doing long press for the key, context menu will appear which allows exporting the key.
