@@ -19,6 +19,9 @@ elfCLOUD (https://secure.elfcloud.fi/en_US/) is Finnish secure cloud storage ser
 **Release 2.1:**
 * Page showing ongoing and past data item upload and download (should allow cancelling upload or download of data items)
 
+**Release 2.2:**
+* Hot-fix for issues with SFOS 2.1.0 Iijoki.
+
 Not yet planned:
 * Data item description and tag management
 * Search based on names, description and tags
